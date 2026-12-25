@@ -1,0 +1,26 @@
+[workspace]
+resolver = "3"
+members = ["crates/pricelapse-*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+pricelapse-core = { path = "crates/pricelapse-core" }
+pricelapse-data = { path = "crates/pricelapse-data" }
+pricelapse-engine = { path = "crates/pricelapse-engine" }
+
+serde = { version = "1", features = ["derive"] }
+
+gpui = "=0.3.0"
+gpui_platform = "=0.3.0"
+gpui-component = "1.1.0"
+
+[profile.release]
+opt-level = 3
+debug = false
+
+[profile.dev]
+opt-level = 1

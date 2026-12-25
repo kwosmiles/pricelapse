@@ -1,0 +1,10 @@
+[package]
+name = "pricelapse-data"
+description = "Pricelapse 的行情数据：tick 文件格式、CSV 导入和演示数据"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+pricelapse-core.workspace = true
+memmap2 = "0.9"

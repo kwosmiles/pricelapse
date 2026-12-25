@@ -1,0 +1,23 @@
+[package]
+name = "pricelapse-app"
+description = "Pricelapse 桌面程序"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "pricelapse"
+path = "src/main.rs"
+
+[dependencies]
+pricelapse-core.workspace = true
+pricelapse-data.workspace = true
+pricelapse-engine.workspace = true
+gpui.workspace = true
+gpui_platform.workspace = true
+gpui-component.workspace = true
+serde = { workspace = true }
+serde_json = "1"
+
+[target.'cfg(windows)'.build-dependencies]
+embed-resource = "3"

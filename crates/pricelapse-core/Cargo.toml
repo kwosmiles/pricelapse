@@ -1,0 +1,9 @@
+[package]
+name = "pricelapse-core"
+description = "Pricelapse 的基础类型：tick、K 线、周期、品种规格和技术指标"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
